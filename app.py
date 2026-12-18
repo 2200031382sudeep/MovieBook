@@ -19,7 +19,7 @@ def create_app():
         try:
             db.create_all()
         except Exception as exc:
-            print("\n*** Could not connect to MySQL. Check your .env file credentials and MySQL service.")
+            print("\n*** Could not connect to the database. Check DATABASE_URL or MySQL environment variables.")
             print("*** Details:\n", exc)
             raise
 
