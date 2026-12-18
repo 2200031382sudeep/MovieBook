@@ -4,6 +4,11 @@ A clean, modern, responsive Movie Ticket Booking System designed after the BookM
 
 Built with **HTML5, CSS3, JavaScript (Vanilla ES6+), Python Flask, SQLAlchemy, and MySQL**.
 
+## Live Deployment
+
+- **Render:** https://moviebook-ityf.onrender.com
+- **Database:** Render PostgreSQL
+
 ---
 
 ## 🌟 Key Features
